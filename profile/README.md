@@ -81,6 +81,8 @@ Now, people live on the Internet 24/7/365. The Internet is always on and you hav
 
 # Technical Information
 
+- [Deployment runbook](https://github.com/swatchtime/.github/blob/main/docs/DEPLOYMENT.md)
+
 <br>
 
 ### The Definition of Beats
