@@ -97,7 +97,7 @@ The landing page is static. Run `python3 -m http.server 8000` from the demo repo
 The [ClawHub listing](https://clawhub.ai/kens-agents/skills/internet-time) showed version **1.0.7**, matching the version in [`SKILL.md`](https://github.com/swatchtime/openclaw-time-skill/blob/main/SKILL.md). It calculates beats locally with Python; it does not call the Swatchtime API. GitHub is the source, and ClawHub distributes the versioned skill. The documented release path below is manual; a Git-triggered release for this repo was not verified.
 
 1. From a clean checkout, review the contents of the skill bundle, bump the version in `SKILL.md` (including its embedded reference metadata), and test the Python script. At `2025-01-01T00:00:00Z`, expect `@041`; at `2025-01-01T23:00:00Z` (Biel midnight), expect `@000`.
-2. Sign in to the [ClawHub CLI](https://docs.openclaw.ai/clawhub/cli) with an account that can publish under `kens-agents`. From the checkout root, where `SKILL.md` is located, run the dry run with the intended version and changelog. Confirm the owner, slug, version, and bundled files. Repeat without `--dry-run` only when ready to release:
+2. Install the [ClawHub CLI](https://docs.openclaw.ai/clawhub/cli) from npm with `npm install -g clawhub`. Then run `clawhub login` with an account that can publish under `kens-agents`. npm only installs the publishing tool; the skill itself is published to ClawHub, not npm. From the checkout root, where `SKILL.md` is located, run the dry run with the intended version and changelog. Confirm the owner, slug, version, and bundled files. Repeat without `--dry-run` only when ready to release:
 
    ```sh
    clawhub skill publish . --owner kens-agents --slug internet-time \
